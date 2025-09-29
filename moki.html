@@ -1,0 +1,627 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Moki Birthday</title>
+        <link href='https://fonts.googleapis.com/css?family=Gwendolyn|Birthstone Bounce|Rouge Script|Carattere|Moirai One|Beau Rivage' rel='stylesheet'>
+        <style>
+            body, body div{
+                background-color: transparent;
+            }
+
+            .frame0{
+                width: 810px;
+                height: 1212px;
+                border: 2px solid black;
+                padding-top: 6px;
+            }
+            .frame{
+                width: 800px;
+                height: 1200px;
+                /* background-color: lightcoral; */
+                overflow: hidden;
+                margin: auto;
+                border: 2px solid black;
+                background-image: url('clouds.jpg');
+                background-repeat: no-repeat;
+                background-size: 800px 1308px;
+                z-index: -1;
+                position: relative;
+            }
+            .cloud1{
+                width: 736px;
+                height: 1308px;
+                /* background-color: red; */
+                position: absolute;
+                top: 0px;
+                right: -95px;
+                z-index: 1;
+                /* opacity: 0.3; */
+            }
+            .cloud2{
+                width: 736px;
+                height: 1308px;
+                /* background-color: red; */
+                position: absolute;
+                top: 0px;
+                left: -100px;
+                z-index: 1;
+                /* opacity: 0.3; */
+            }
+            .cloud3{
+                width: 736px;
+                height: 1328px;
+                /* background-color: red; */
+                position: absolute;
+                top: -20px;
+                left: -90px;
+                z-index: 1;
+                /* opacity: 0.3; */
+            }
+            .cloud4{
+                width: 790px;
+                height: 1308px;
+                /* background-color: red; */
+                position: absolute;
+                top: 0px;
+                left: -95px;
+                z-index: 1;
+                /* opacity: 0.3; */
+            }
+
+            .watermark1{
+                width: 612px;
+                height: 1100px;
+                position: absolute;
+                top: 0px;
+                left: 0px;
+                opacity: 0.6;
+            }
+            .watermark2{
+                width: 612px;
+                height: 1100px;
+                position: absolute;
+                top: 0px;
+                right: 0px;
+                opacity: 0.5;
+            }
+
+
+
+
+            .bg{
+                width: 600px;
+                height: 100px;
+                /* background-color: red; */
+                margin: auto;
+                z-index: -1;
+                
+            }
+            .background_balloons{
+                width: 100%;
+                height: 100%;
+                /* background-color: lightgreen; */
+                position: relative;
+            }
+            
+            img.bg_balloons{
+                width: 800px;
+                height: 495px;
+                position: absolute;
+                top: -100px;
+                left: -100px;
+                z-index: 2;
+            }
+
+
+            .content{
+                background-color: white;
+                width: 600px;
+                height: 1000px;
+                margin: auto;
+                /* border: 1px solid black; */
+                border-top-left-radius: 250px;
+                border-top-right-radius: 250px;
+                z-index: 0;
+                /* overflow: hidden; */
+                /* background-image: linear-gradient(to top, white, white, lightblue, skyblue, dodgerblue); */
+            }
+            
+
+
+            /* one content */
+            .one_content{
+                width: 100%;
+                height: 450px;
+                /* background-color: lightcoral; */
+                float: left;
+                font-family: 'Rouge Script';
+                font-size: 50px;
+                position: relative;
+                color: navy;
+            }
+            .one_num{
+                width: 220px;
+                height: 309px;
+                /* background-color: red; */
+                position: relative;
+                margin: auto;
+                margin-top: 80px;
+                padding-top: 50px;
+            }
+            img.one{
+                width: 220px;
+                height: 309px;
+                position: absolute;
+                top: -50px;
+                padding-top: 50px;
+            }
+            img.elephant{
+                width: 400px;
+                height: 200px;
+                position: absolute;
+                bottom: 70px;
+                right: -105px;
+            }
+            .invite{
+                width: 125px;
+                height: 30px;
+                /* background-color: darkorange; */
+                font-size: 21px;
+                position: absolute;
+                top: 0px;
+                left: 0px;
+                text-align: right;
+            }
+            .moki{
+                width: 275px;
+                height: 130px;
+                /* background-color: darkslateblue; */
+                font-size: 50px;
+                position: absolute;
+                top: 95px;
+                left: -66px;
+                text-align: right;
+                line-height: 45px;
+                rotate: -10deg;
+                text-shadow: 2px 2px 5px white;
+                padding-top: 50px;
+            }
+            .fnt{
+                font-family:'Carattere';
+                font-size: 75px;
+            }
+            .hbd{
+                width: 100%;
+                height: 75%;
+                /* background-color: lightgreen; */
+                z-index: 3;
+                position: absolute;
+                top: 0px;
+                left: 0px;
+                padding-top: 50px;
+            }
+            div.happy{
+                width: 33%;
+                height: 100%;
+                /* background-color: darkkhaki; */
+                float: left;
+                position: relative;
+                margin-top: 50px;
+                z-index: 2;
+            }
+            img.happy{
+                width: 74px;
+                height: 74px;
+                position: absolute;
+                top: 127px;
+                left: 133px;
+                rotate: -10deg;
+            }
+            div.bday{
+                width: 34%;
+                height: 100%;
+                /* background-color: darksalmon; */
+                float: left;
+                position: relative;
+                margin-top: 50px;
+                z-index: 2;
+            }
+            img.bday{
+                width: 74px;
+                height: 74px;
+                position: absolute;
+                top: 130px;
+                left: -61px;
+                rotate: -10deg;
+            }
+            
+            img.b1{
+                width: 509.6px;
+                height: 522px;
+                position: absolute;
+                top: -68px;
+                left: -285px;
+                z-index: 2;
+                rotate: 18deg;
+            }
+            img.b2{
+                width: 509.6px;
+                height: 522px;
+                position: absolute;
+                top: -175px;
+                left: -240px;
+                z-index: 2;
+                rotate: 9deg;
+            }
+            /* img.b3{
+                width: 400px;
+                height: 410px;
+                position: absolute;
+                top: -175px;
+                right: -10px;
+                z-index: 2;
+            } */
+            img.b4{
+                width: 509.6px;
+                height: 522px;
+                position: absolute;
+                top: 190px;
+                left: -329px;
+                z-index: 2;
+                rotate: 0deg;
+            }
+            img.balloon_threads{
+                width: 200px;
+                height: 200px;
+                /* background-color: red; */
+                position: absolute;
+                top: 255px;
+                left: -6px;
+                z-index: 0;
+                rotate: 10deg;
+                opacity: 0.6;
+            }
+            img.meow{
+                width: 278px;
+                height: 278px;
+                position: absolute;
+                top: 345px;
+                left: -60.5px;
+                z-index: 3;
+            }
+            img.panda{
+                width: 220px;
+                height: 220px;
+                position: absolute;
+                top: 350px;
+                right: -50px;
+                z-index: 3;
+            }
+            img.heart{
+                width: 100px;
+                height: 87.5px;
+                position: absolute;
+                top: 300px;
+                left: 251px;
+                z-index: 3;
+                rotate: -8deg;
+            }
+            img.ribbon1{
+                width: 200px;
+                height: 200px;
+                background-color: transparent;
+                position: absolute;
+                top: 695px;
+                left: 30px;
+                z-index: 3;
+            }
+            img.ribbon2{
+                width: 200px;
+                height: 200px;
+                background-color: transparent;
+                position: absolute;
+                top: 655px;
+                right: 25px;
+                z-index: 3;
+            }
+
+
+            
+
+
+            .date{
+                width: 33%;
+                height: 100%;
+                /* background-color: red; */
+                margin: auto;
+                font-family: 'Carattere';
+                font-size: 21px;
+                float: left;
+                color: darkslateblue;
+            }
+            .date_info{
+                width: 100%;
+                height: 60%;
+                position: relative;
+                margin: auto;
+                margin-top: 35px;
+                /* background-color: lightgrey; */
+            }
+            span.date1{
+                position: absolute;
+                bottom: -710px;          /* -35px  --> -685px( -650 - 25 ) */
+                right: 325px;           /* 65px  -->  325px( 260 ) */
+                font-size: 65px;
+            }
+            span.date2{
+                position: absolute;
+                bottom: -673px;            /* 2px  -->  648px( -650 ) */
+                right: 287px;               /* 27px  --> 287px( 260 )*/ 
+                font-size: 21px;
+            }
+            span.date3{
+                position: absolute;
+                bottom: -695px;              /* -20px  --> -670px( -650 ) */
+                right: 290px;                /* 27px  --> 287px( 260 ) */
+                font-size: 21px;
+            }
+            div.date_3_4{
+                width: 2px;
+                height: 36px;
+                border-radius: 10px;
+                background-color: darkblue;
+                position: absolute;
+                bottom: -690px;              /* -20px  --> -665px( -645 ) */
+                right: 279px;                /* 25px  --> 279px ( 254 ) */
+                rotate: 9deg;
+            }
+            span.date4{
+                position: absolute;
+                bottom: -710px;              /* -45px  --> -685px( 640 ) */
+                right: 247px;                /* 33px  -->  247px( 214 ) */
+                font-size: 60px;
+            }
+            span.date5{
+                position: absolute;
+                bottom: -700px;
+                right: 225px;
+                font-size: 30px;
+            }
+
+
+
+
+
+
+            /* Rectangle frame content */
+            .frame_content{
+                width: 100%;
+                height: 500px;
+                /* background-color: lightsalmon; */
+                float: right;
+            }
+            .rect_frame{
+                width: 300px;
+                height: 300px;
+                margin: auto;
+                margin-top: 50px;
+                /* background-color: white; */
+                position: relative;
+            }
+            img.rect_frame_img{
+                width: 345px;
+                height: 473px;
+                /* background-color: lightgoldenrodyellow; */
+                rotate: -39deg;
+                position: absolute;
+                top: -100px;
+                left: -35px;
+                z-index: 1;
+            }
+            .rect1{
+                width: 300px;
+                height: 300px;
+                border: 2px solid transparent;
+                border-image: linear-gradient(to top, rgb(255, 227, 103), rgb(144, 128, 83),
+                                                        rgb(255, 227, 103), rgb(144, 128, 83),
+                                                        rgb(255, 227, 103), rgb(144, 128, 83)) 1;
+                rotate: 42deg;
+                z-index: 1;
+            }
+            .rect2{
+                width: 300px;
+                height: 300px;
+                border: 2px solid transparent;
+                border-image: linear-gradient(to left, rgb(144, 128, 83), rgb(255, 227, 103), 
+                                                        rgb(144, 128, 83), rgb(255, 227, 103), 
+                                                        rgb(144, 128, 83), rgb(255, 227, 103)) 1;
+                position: absolute;
+                top: 0px;
+                left: 0px;
+                rotate: 32deg;
+                z-index: 2;
+            }
+            .rect3{
+                width: 300px;
+                height: 300px;
+                border: 2px solid transparent;
+                border-image: linear-gradient(to top, rgb(255, 227, 103), rgb(144, 128, 83),
+                                                        rgb(255, 227, 103), rgb(144, 128, 83)
+                                                        rgb(255, 227, 103), rgb(144, 128, 83)) 1;
+                position: absolute;
+                top: 0px;
+                left: 0px;
+                rotate: 39deg;
+                overflow: hidden;
+            }
+
+
+            /* Balloon in rectangle frame */
+            img.frame_balloon1{
+                width: 167.6px;
+                height: 267.9px;
+                position: absolute;
+                top: -20px;
+                left: -110px;
+                z-index: 2;
+                rotate: -7deg;
+            }
+            img.frame_balloon2{
+                width: 302.2px;
+                height: 197.3px;
+                position: absolute;
+                top: -88px;
+                right: -150px;
+                z-index: 1;
+                rotate: 5deg;
+            }
+            img.frame_balloon3{
+                width: 302.2px;
+                height: 197.3px;
+                position: absolute;
+                top: 35px;
+                right: -95px;
+                z-index: 1;
+                rotate: 5deg;
+            }
+
+
+
+            /* Cake and gifts */
+            img.cake{
+                width: 225px;
+                height: 390px;
+                z-index: 3;
+                position: absolute;
+                bottom: -125px;
+                left: -20px;
+                z-index: 2;
+            }
+            img.gifts1{
+                width: 300px;
+                height: 337.5px;
+                position: absolute;
+                bottom: -165px;
+                right: -175px;
+                z-index: 1;
+            }
+            img.gifts2_1{
+                width: 300px;
+                height: 337.5px;
+                position: absolute;
+                bottom: -215px;
+                left: -220px;
+            }
+            img.gifts2_2{
+                width: 300px;
+                height: 337.5px;
+                position: absolute;
+                bottom: -228px;
+                left: -315px;
+            }
+            img.gifts2_3{
+                width: 480px;
+                height: 600px;
+                position: absolute;
+                bottom: -225px;
+                left: -281px;
+                z-index: -1;
+            }
+            img.gifts2_4{
+                width: 400px;
+                height: 500px;
+                position: absolute;
+                bottom: -245px;
+                left: -276px;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="frame0">
+            <div class="frame">
+                <div class="bg">
+                    <div class="background_balloons">
+                        <img src="blue_n_white.png" alt="Blue and white ballons in background" class="bg_balloons">
+                        <img src="blue_balloon1.png" alt="meow hanging balloon" class="b1">
+                        <img src="blue_balloon1.png" alt="meow hanging balloon" class="b2">
+                        <img src="white_balloon1.png" alt="meow hanging balloon" class="b3">
+                        <img src="white_balloon1.png" alt="meow hanging balloon" class="b4">
+                        <img src="balloon_threads.png" alt="meow - balloon attached thread" class="balloon_threads">
+                        <img src="meow.png" alt="flying meow image" class="meow">
+                        <img src="panda.png" alt="flying panda image" class="panda">
+                        <img src="cloud1.png" alt="background Clouds" class="cloud1">
+                        <img src="cloud2.png" alt="background Clouds" class="cloud2">
+                        <img src="cloud3.png" alt="background Clouds" class="cloud3">
+                        <img src="cloud4.png" alt="background Clouds" class="cloud4">
+                        <img src="blue_watermark.png" alt="Blue color Watermark" class="watermark1">
+                        <img src="blue_watermark_rotate.png" alt="Blue color Watermark" class="watermark2">
+                        <img src="hearts.gif" alt='heart gif in Moki' class="heart">
+                        <img src="ribbon1.png" alt="ribbon left" class="ribbon1">
+                        <img src="ribbon2.png" alt="ribbon right" class="ribbon2">
+                    </div>
+                </div>
+                <div class="content">
+                    <div class="one_content">
+                        <div class="one_num">
+                            <img src="one.png" alt="one number" class="one">
+                            <img src="elephant.png" alt="Elephant" class="elephant">
+                            <div class="moki">
+                                <span class="fnt">M</span>
+                                <span>&nbsp;&nbsp;kshith</span>
+                                <br>
+                                <span class="fnt" style="font-size: 55px;">N</span>
+                                <span>andan</span>
+                                <span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+                            </div>
+                        </div>
+                        <div class="hbd">
+                            <div class="happy">
+                                <img src="happy.png" alt="Birthday background" class="happy">
+                            </div>
+                            <div class="bday">
+                                <img src="bday.png" alt="Birthday background" class="bday">
+                            </div>
+                            <div class="date">
+                                <div class="date_info">
+                                    
+                                    <span class="date1">30</span>
+                                    <span class="date2">Sept</span>
+                                    <span class="date3">2025</span>
+                                    <div class="date_3_4">
+                                        &nbsp;
+                                    </div>
+                                    <span class="date4">7</span>
+                                    <span class="date5">pm</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="frame_content">
+                            <div class="rect_frame">
+                                <div class="rect1">
+                                    &nbsp;
+                                </div>
+                                <div class="rect2">
+                                    &nbsp;
+                                </div>
+                                <div class="rect3">
+                                    <img src="moki.png" alt="Blurred background" class="rect_frame_img">
+                                </div>
+                                <img src="frame_blue_balloon1.png" alt="Balloons attached to frame" class="frame_balloon1">
+                                <img src="frame_blue_balloon2.png" alt="Balloons attached to frame" class="frame_balloon2">
+                                <img src="frame_blue_balloon3.png" alt="Balloons attached to frame" class="frame_balloon3">
+                                <img src="cake.png" alt="Cake" class="cake">
+                                <img src="gifts1.png" alt="gifts" class="gifts1">
+                                <img src="gifts2_1.png" alt="gifts" class="gifts2_1">
+                                <img src="gifts2_2.png" alt="gifts" class="gifts2_2">
+                                <img src="gifts2_3.png" alt="gifts" class="gifts2_3">
+                                <img src="gifts2_4.png" alt="gifts" class="gifts2_4">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>   
+        </div>    
+    </body>
+</html>
